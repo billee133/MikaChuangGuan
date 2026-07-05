@@ -1,0 +1,43 @@
+[gd_resource type="SpriteFrames" load_steps=38 format=3 uid="uid://enemy_anim"]
+
+[ext_resource type="CompressedTexture2D" uid="uid://e4f5a6b7c8d9e" path="res://assets/sprites/enemies/enemies_sheet.png" id="1_tx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime_0"]
+atlas = ExtResource("1_tx")
+region = Rect2(0, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime_1"]
+atlas = ExtResource("1_tx")
+region = Rect2(16, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime_2"]
+atlas = ExtResource("1_tx")
+region = Rect2(32, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime_3"]
+atlas = ExtResource("1_tx")
+region = Rect2(48, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_0"]
+atlas = ExtResource("1_tx")
+region = Rect2(64, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_1"]
+atlas = ExtResource("1_tx")
+region = Rect2(80, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_2"]
+atlas = ExtResource("1_tx")
+region = Rect2(96, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_3"]
+atlas = ExtResource("1_tx")
+region = Rect2(112, 0, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_mushroom_0"]
+atlas = ExtResource("1_tx")
+region = Rect2(128, 0, 16, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_mushroom_1"]
+atlas = ExtResource("1_tx")
+region = Rect2(144, 0, 16, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_mushroom_2"]
+atlas = ExtResource("1_tx")
+region = Rect2(160, 0, 16, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_mushroom_3"]
+atlas = ExtResource("1_tx")
+region = Rect2(176, 0, 16, 24)
+
+[resource]
+animations = [{"frames": [SubResource("AtlasTexture_slime_0"), SubResource("AtlasTexture_slime_1"), SubResource("AtlasTexture_slime_2"), SubResource("AtlasTexture_slime_3")], "loop": true, "name": "slime", "speed": 6},{"frames": [SubResource("AtlasTexture_bat_0"), SubResource("AtlasTexture_bat_1"), SubResource("AtlasTexture_bat_2"), SubResource("AtlasTexture_bat_3")], "loop": true, "name": "bat", "speed": 8},{"frames": [SubResource("AtlasTexture_mushroom_0"), SubResource("AtlasTexture_mushroom_1"), SubResource("AtlasTexture_mushroom_2"), SubResource("AtlasTexture_mushroom_3")], "loop": true, "name": "mushroom", "speed": 6}]

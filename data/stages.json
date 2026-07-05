@@ -1,0 +1,192 @@
+{
+	"_comment": "关卡配置 - MVP 版本 (世界1: 翠绿森林)",
+	"_version": 2,
+	"worlds": [
+		{
+			"id": 1,
+			"name": "翠绿森林",
+			"stages": [
+				{
+					"id": "1-1",
+					"name": "初入密林",
+					"type": "normal",
+					"base_score": 1000,
+					"time_limit": 120,
+					"time_bonus_threshold": 60,
+					"difficulty": 1,
+					"layout": {
+						"world_width": 60,
+						"ground_y": 35,
+						"ground_segments": [
+							{ "start": 0, "end": 20, "tile": 0 },
+							{ "start": 21, "end": 40, "tile": 0 },
+							{ "start": 41, "end": 60, "tile": 0 }
+						],
+						"gaps": [
+							{ "x": 20, "width": 1 }
+						],
+						"platforms": [
+							{ "x": 10, "y": 30, "w": 4, "tile": 3 },
+							{ "x": 25, "y": 28, "w": 3, "tile": 3 },
+							{ "x": 35, "y": 30, "w": 5, "tile": 3 },
+							{ "x": 45, "y": 26, "w": 3, "tile": 3 }
+						],
+						"decorations": [
+							{ "x": 5, "y": 34, "tile": 4 },
+							{ "x": 15, "y": 34, "tile": 4 },
+							{ "x": 30, "y": 34, "tile": 4 }
+						],
+						"player_start": { "x": 2, "y": 33 },
+						"goal": { "x": 58, "y": 33 }
+					},
+					"enemies": [
+						{ "id": "slime", "count": 5 }
+					],
+					"collectibles": { "coins": 200, "hidden_coins": 100 },
+					"next_stage": "1-2"
+				},
+				{
+					"id": "1-2",
+					"name": "藤蔓小径",
+					"type": "normal",
+					"base_score": 1200,
+					"time_limit": 120,
+					"time_bonus_threshold": 60,
+					"difficulty": 1,
+					"layout": {
+						"world_width": 70,
+						"ground_y": 35,
+						"ground_segments": [
+							{ "start": 0, "end": 15, "tile": 0 },
+							{ "start": 18, "end": 35, "tile": 0 },
+							{ "start": 38, "end": 55, "tile": 0 },
+							{ "start": 58, "end": 70, "tile": 0 }
+						],
+						"gaps": [
+							{ "x": 15, "width": 3 },
+							{ "x": 35, "width": 3 },
+							{ "x": 55, "width": 3 }
+						],
+						"platforms": [
+							{ "x": 14, "y": 30, "w": 3, "tile": 3 },
+							{ "x": 22, "y": 29, "w": 4, "tile": 3 },
+							{ "x": 34, "y": 30, "w": 3, "tile": 3 },
+							{ "x": 42, "y": 28, "w": 3, "tile": 3 },
+							{ "x": 54, "y": 30, "w": 3, "tile": 3 }
+						],
+						"player_start": { "x": 2, "y": 33 },
+						"goal": { "x": 68, "y": 33 }
+					},
+					"enemies": [
+						{ "id": "slime", "count": 4 },
+						{ "id": "bat", "count": 3 }
+					],
+					"collectibles": { "coins": 250, "hidden_coins": 100 },
+					"next_stage": "1-3"
+				},
+				{
+					"id": "1-3",
+					"name": "蘑菇洞穴",
+					"type": "collect",
+					"base_score": 1500,
+					"time_limit": 150,
+					"time_bonus_threshold": 75,
+					"difficulty": 2,
+					"layout": {
+						"world_width": 80,
+						"ground_y": 35,
+						"ground_segments": [
+							{ "start": 0, "end": 12, "tile": 0 },
+							{ "start": 16, "end": 28, "tile": 0 },
+							{ "start": 32, "end": 45, "tile": 0 },
+							{ "start": 48, "end": 62, "tile": 0 },
+							{ "start": 66, "end": 80, "tile": 0 }
+						],
+						"gaps": [
+							{ "x": 12, "width": 4 },
+							{ "x": 28, "width": 4 },
+							{ "x": 45, "width": 3 },
+							{ "x": 62, "width": 4 }
+						],
+						"platforms": [
+							{ "x": 11, "y": 29, "w": 3, "tile": 3 },
+							{ "x": 20, "y": 28, "w": 4, "tile": 3 },
+							{ "x": 31, "y": 29, "w": 2, "tile": 3 },
+							{ "x": 40, "y": 27, "w": 3, "tile": 3 },
+							{ "x": 47, "y": 29, "w": 3, "tile": 3 },
+							{ "x": 56, "y": 26, "w": 4, "tile": 3 },
+							{ "x": 65, "y": 29, "w": 2, "tile": 3 }
+						],
+						"ceilings": [
+							{ "x": 8, "y": 20, "w": 6, "tile": 1 },
+							{ "x": 30, "y": 18, "w": 4, "tile": 1 },
+							{ "x": 52, "y": 20, "w": 5, "tile": 1 }
+						],
+						"player_start": { "x": 2, "y": 33 },
+						"goal": { "x": 78, "y": 33 }
+					},
+					"collect_target": { "item": "magic_mushroom", "count": 5 },
+					"enemies": [
+						{ "id": "bat", "count": 4 },
+						{ "id": "mushroom", "count": 3 }
+					],
+					"collectibles": { "coins": 300, "hidden_coins": 150 },
+					"next_stage": "1-4"
+				},
+				{
+					"id": "1-4",
+					"name": "巨树守卫",
+					"type": "boss",
+					"base_score": 3000,
+					"time_limit": 180,
+					"time_bonus_threshold": 90,
+					"difficulty": 3,
+					"layout": {
+						"world_width": 60,
+						"ground_y": 35,
+						"ground_segments": [
+							{ "start": 0, "end": 60, "tile": 0 }
+						],
+						"gaps": [],
+						"platforms": [
+							{ "x": 6, "y": 28, "w": 4, "tile": 3 },
+							{ "x": 18, "y": 26, "w": 4, "tile": 3 },
+							{ "x": 30, "y": 24, "w": 4, "tile": 3 },
+							{ "x": 42, "y": 26, "w": 4, "tile": 3 }
+						],
+						"boss_arena": { "x": 50, "y": 33, "w": 10 },
+						"player_start": { "x": 2, "y": 33 },
+						"goal": { "x": 55, "y": 33 }
+					},
+					"boss": { "id": "tree_guardian", "hp": 500, "attack": 20 },
+					"enemies": [
+						{ "id": "mushroom", "count": 2 }
+					],
+					"collectibles": { "coins": 500 },
+					"next_stage": ""
+				}
+			]
+		}
+	],
+	"enemies": {
+		"slime": { "name": "史莱姆", "hp": 20, "attack": 5, "speed": "slow", "score_reward": 50 },
+		"bat": { "name": "蝙蝠", "hp": 15, "attack": 8, "speed": "fast", "score_reward": 60 },
+		"mushroom": { "name": "蘑菇人", "hp": 40, "attack": 10, "speed": "medium", "score_reward": 80 },
+		"skeleton": { "name": "骷髅兵", "hp": 50, "attack": 15, "speed": "medium", "score_reward": 100 }
+	},
+	"bosses": {
+		"tree_guardian": { "name": "巨树守卫", "hp": 500, "attack": 20, "speed": "slow", "score_reward": 1000 }
+	},
+	"tiles": {
+		"_comment": "图块索引 (tileset_forest.png 8x8 网格)",
+		"ground_grass": { "col": 0, "row": 0 },
+		"ground_grass_top": { "col": 0, "row": 1 },
+		"ground_stone": { "col": 0, "row": 2 },
+		"wall": { "col": 1, "row": 0 },
+		"platform_wood": { "col": 1, "row": 1 },
+		"platform_iron": { "col": 1, "row": 2 },
+		"spike": { "col": 2, "row": 0 },
+		"flag": { "col": 2, "row": 1 },
+		"chest": { "col": 2, "row": 2 }
+	}
+}

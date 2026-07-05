@@ -1,0 +1,115 @@
+[gd_scene load_steps=8 format=3 uid="uid://dtwcw0wdg43eh"]
+
+[ext_resource type="Script" path="res://scripts/battle/battle_scene.gd" id="1_ff2a6"]
+[ext_resource type="Script" path="res://scripts/battle/player_controller.gd" id="2_s7d8f"]
+[ext_resource type="Script" path="res://scripts/core/card_effect_system.gd" id="3_t5g6h"]
+[ext_resource type="Script" path="res://scripts/battle/level_generator.gd" id="4_j7k8l"]
+[ext_resource type="PackedScene" path="res://scenes/Goal.tscn" id="5_m9n0p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_atk"]
+size = Vector2(36, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_col"]
+size = Vector2(14, 22)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_gnd"]
+
+[node name="BattleScene" type="Node2D"]
+script = ExtResource("1_ff2a6")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 0
+offset_top = 0
+offset_right = 960
+offset_bottom = 540
+color = Color(0.15, 0.18, 0.25, 1)
+z_index = -10
+
+[node name="TileMap" type="TileMap" parent="."]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(100, 400)
+script = ExtResource("2_s7d8f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
+scale = Vector2(3, 3)
+
+[node name="AttackArea" type="Area2D" parent="Player"]
+collision_layer = 4
+collision_mask = 8
+
+[node name="AttackShape" type="CollisionShape2D" parent="Player/AttackArea"]
+shape = SubResource("RectangleShape2D_atk")
+position = Vector2(28, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+shape = SubResource("RectangleShape2D_col")
+position = Vector2(0, -12)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+
+[node name="Ground" type="StaticBody2D" parent="."]
+
+[node name="GroundShape" type="CollisionShape2D" parent="Ground"]
+shape = SubResource("WorldBoundaryShape2D_gnd")
+
+[node name="CardEffects" type="Node" parent="."]
+script = ExtResource("3_t5g6h")
+
+[node name="LevelGen" type="Node" parent="."]
+script = ExtResource("4_j7k8l")
+
+[node name="EnemySpawnPoints" type="Node2D" parent="."]
+
+[node name="Collectibles" type="Node2D" parent="."]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TopBar" type="ColorRect" parent="UI"]
+layout_mode = 0
+offset_left = 0
+offset_top = 0
+offset_right = 960
+offset_bottom = 40
+color = Color(0, 0, 0, 0.6)
+
+[node name="HPLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 12
+offset_top = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "HP: 100/100"
+
+[node name="CoinLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 180
+offset_top = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "金币: 0"
+
+[node name="ScoreLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 360
+offset_top = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "积分: 0"
+
+[node name="TimeLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 750
+offset_top = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "时间: 0s"
+
+[node name="HitLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 870
+offset_top = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "HIT: 0"

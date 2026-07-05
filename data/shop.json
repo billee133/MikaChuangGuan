@@ -1,0 +1,82 @@
+{
+	"_comment": "商城商品配置 - MVP 版本",
+	"_version": 1,
+	"categories": [
+		{
+			"id": "card_skins",
+			"name": "卡牌外观",
+			"items": [
+				{
+					"id": "border_bronze",
+					"name": "卡牌边框·青铜",
+					"type": "border",
+					"rarity": "N",
+					"cost": { "type": "score", "amount": 2000 },
+					"preview": ""
+				},
+				{
+					"id": "border_silver",
+					"name": "卡牌边框·白银",
+					"type": "border",
+					"rarity": "R",
+					"cost": { "type": "score", "amount": 5000 },
+					"preview": ""
+				},
+				{
+					"id": "border_gold",
+					"name": "卡牌边框·黄金",
+					"type": "border",
+					"rarity": "SR",
+					"cost": { "type": "score", "amount": 12000 },
+					"preview": ""
+				}
+			]
+		},
+		{
+			"id": "character_skins",
+			"name": "角色外观",
+			"items": [
+				{
+					"id": "skin_hero_red",
+					"name": "赤红勇者",
+					"type": "character_skin",
+					"character_id": "hero_001",
+					"rarity": "R",
+					"cost": { "type": "score", "amount": 8000 },
+					"preview": ""
+				},
+				{
+					"id": "skin_hero_blue",
+					"name": "苍蓝游侠",
+					"type": "character_skin",
+					"character_id": "hero_001",
+					"rarity": "SR",
+					"cost": { "type": "score", "amount": 20000 },
+					"preview": ""
+				}
+			]
+		},
+		{
+			"id": "effects",
+			"name": "特效外观",
+			"items": [
+				{
+					"id": "fx_starlight",
+					"name": "抽卡特效·星光",
+					"type": "gacha_fx",
+					"rarity": "R",
+					"cost": { "type": "score", "amount": 4000 },
+					"preview": ""
+				},
+				{
+					"id": "fx_flame",
+					"name": "抽卡特效·烈焰",
+					"type": "gacha_fx",
+					"rarity": "SR",
+					"cost": { "type": "score", "amount": 10000 },
+					"preview": ""
+				}
+			]
+		}
+	]
+}

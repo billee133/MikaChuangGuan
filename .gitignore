@@ -1,0 +1,21 @@
+# Godot 项目忽略文件
+.godot/
+*.translation
+*.import
+.mono/
+data_*/
+export/
+*.pck
+*.zip
+*.7z
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

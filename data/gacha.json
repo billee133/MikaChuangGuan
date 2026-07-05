@@ -1,0 +1,41 @@
+{
+	"_comment": "抽卡概率配置",
+	"_version": 1,
+	"pools": {
+		"common": {
+			"name": "基础卡池",
+			"cost_type": "coins",
+			"cost_single": 1000,
+			"cost_multi": 9000,
+			"multi_count": 10,
+			"probabilities": {
+				"N": 0.60,
+				"R": 0.30,
+				"SR": 0.08,
+				"SSR": 0.02
+			},
+			"pity": {
+				"R": { "count": 10 },
+				"SR": { "count": 50 },
+				"SSR": { "count": 100 }
+			}
+		},
+		"rare": {
+			"name": "高级卡池",
+			"cost_type": "diamonds",
+			"cost_single": 150,
+			"cost_multi": 1350,
+			"multi_count": 10,
+			"probabilities": {
+				"R": 0.50,
+				"SR": 0.35,
+				"SSR": 0.14,
+				"UR": 0.01
+			},
+			"pity": {
+				"SR": { "count": 10 },
+				"SSR": { "count": 50 }
+			}
+		}
+	}
+}

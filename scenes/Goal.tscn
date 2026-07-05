@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://btxs8fhmvhwm5"]
+
+[ext_resource type="Script" path="res://scripts/battle/goal.gd" id="1_kq3f1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8g7b"]
+size = Vector2(16, 48)
+
+[node name="Goal" type="Area2D" script=ExtResource("1_kq3f1")]
+collision_layer = 0
+collision_mask = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+position = Vector2(0, -20)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_j8g7b")
+position = Vector2(0, -24)

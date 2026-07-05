@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhvkp4tvgdc1m"]
+
+[ext_resource type="Script" path="res://scripts/battle/coin.gd" id="1_qr83s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ct51q"]
+radius = 6.0
+
+[node name="Coin" type="Area2D" script=ExtResource("1_qr83s")]
+collision_layer = 0
+collision_mask = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.5, 1.5)
+modulate = Color(1, 0.92, 0.2, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ct51q")
+
+[node name="CollectSound" type="AudioStreamPlayer2D" parent="."]

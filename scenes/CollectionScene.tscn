@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0yxt082b5aw"]
+
+[ext_resource type="Script" path="res://scripts/ui/collection_screen.gd" id="1_3nc4r"]
+
+[node name="CollectionScene" type="Control" layout_mode=3]
+script = ExtResource("1_3nc4r")
+anchors_preset = 0
+size = Vector2(960, 540)
+
+[node name="TitleLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 20.0
+offset_right = 680.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 28
+text = "卡牌图鉴"
+horizontal_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 80.0
+offset_right = 680.0
+offset_bottom = 110.0
+text = "收集进度: 0/15"
+horizontal_alignment = 1
+
+[node name="CardGrid" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 130.0
+offset_right = 860.0
+offset_bottom = 450.0
+columns = 5
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 480.0
+offset_right = 580.0
+offset_bottom = 520.0
+text = "返回"

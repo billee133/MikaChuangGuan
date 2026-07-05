@@ -1,0 +1,147 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="秘卡闯关"
+config/description="抽卡决定规则，技术决定收益 - 卡牌盲盒横版像素过关游戏"
+run/main_scene="res://scenes/TitleScene.tscn"
+config/features=PackedStringArray("4.7")
+config/icon="res://assets/sprites/ui/icon.png"
+
+[autoload]
+
+Globals="*res://scripts/core/globals.gd"
+EventBus="*res://scripts/core/event_bus.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/resizable=false
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/stretch/mode="canvas_items"
+
+[dotnet]
+
+enabled=false
+
+[export.android]
+
+custom_template/debug=""
+custom_template/release=""
+gradle_build/export_format=0
+plugins/remote_debug=false
+screen/immersive_mode=true
+
+[export.linuxbsd.x11_64]
+
+custom_template/debug=""
+custom_template/release=""
+binary_format/embed_pck=true
+texture_format/bptc=true
+
+[export.macos]
+
+custom_template/debug=""
+custom_template/release=""
+binary_format/embed_pck=true
+texture_format/bptc=true
+
+[export.windows.64]
+
+custom_template/debug=""
+custom_template/release=""
+binary_format/embed_pck=true
+texture_format/bptc=true
+texture_format/s3tc=true
+
+[filelogging]
+
+file_logging/enable_file_logging=false
+
+[input]
+
+ui_left={
+"deadzone": 0.5,
+"events": [{
+"keycode": 4194319,
+"type": 0
+}]
+}
+ui_right={
+"deadzone": 0.5,
+"events": [{
+"keycode": 4194321,
+"type": 0
+}]
+}
+jump={
+"deadzone": 0.5,
+"events": [{
+"keycode": 122,
+"type": 0
+}, {
+"keycode": 32,
+"type": 0
+}]
+}
+attack={
+"deadzone": 0.5,
+"events": [{
+"keycode": 120,
+"type": 0
+}, {
+"keycode": 74,
+"type": 0
+}]
+}
+skill={
+"deadzone": 0.5,
+"events": [{
+"keycode": 99,
+"type": 0
+}, {
+"keycode": 75,
+"type": 0
+}]
+}
+dash={
+"deadzone": 0.5,
+"events": [{
+"keycode": 4194322,
+"type": 0
+}]
+}
+interact={
+"deadzone": 0.5,
+"events": [{
+"keycode": 4194320,
+"type": 0
+}, {
+"keycode": 69,
+"type": 0
+}]
+}
+
+[ios]
+
+custom_template/debug=""
+custom_template/release=""
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
