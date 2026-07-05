@@ -2,7 +2,7 @@
 
 抽卡决定规则，技术决定收益。
 
-> GitHub: https://github.com/你的用户名/MikaChuangGuan
+> GitHub: https://github.com/billee133/MikaChuangGuan
 
 ## 文档导航
 
